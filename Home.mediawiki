@@ -11,9 +11,9 @@ __NOTOC__
 ├── pyproject.toml
 ├── setup.cfg
 ├── src
-│       ├── ura_token
-│       ├── __init__.py
-│       └── example.py
+│    ├── ura_token
+│    ├── __init__.py
+│    └── example.py
 └── tests
 </pre>
 
