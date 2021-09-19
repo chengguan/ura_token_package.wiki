@@ -17,7 +17,7 @@ __NOTOC__
 └── tests
 </pre>
 
-# For file content, see: https://github.com/chengguan/ura_token_package
+* For file content, see: https://github.com/chengguan/ura_token_package
 
 ===Packaging Python Package===
 
