@@ -4,6 +4,7 @@ __NOTOC__
 '''IMPORTANT''': pypi and testpypi are separate services. You need to register and verify email on each of them to use their service.
 
 === Directory Structure ===
+<pre>
 .
 ├── LICENSE
 ├── README.md
@@ -14,6 +15,7 @@ __NOTOC__
 │       ├── __init__.py
 │       └── example.py
 └── tests
+</pre>
 
 # For file content, see: https://github.com/chengguan/ura_token_package
 
