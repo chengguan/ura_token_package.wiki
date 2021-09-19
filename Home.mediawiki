@@ -1,4 +1,4 @@
-[Python Packaging](https://packaging.python.org/tutorials/packaging-projects/)
+[https://packaging.python.org/tutorials/packaging-projects/ Python Packaging]
 
 '''IMPORTANT''': pypi and testpypi are separate services. You need to register and verify email on each of them to use their service.
 
